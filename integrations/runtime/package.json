@@ -1,7 +1,7 @@
 {
   "dependencies": {
     "@tencent-weixin/openclaw-weixin": "2.4.10",
-    "openclaw": "2026.10.10",
+    "openclaw": "2026.12.23",
     "npm": "file:vendor/npm-12.2.2-dafeiyu.1.tgz"
   },
   "overrides": {
